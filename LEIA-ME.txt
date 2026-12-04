@@ -1,0 +1,23 @@
+====================================================================
+  URNA ELETRONICA - JAVA SWING + FIREBASE CLOUD FIRESTORE (AV3 POO)
+====================================================================
+
+1. COMO CONFIGURAR O FIREBASE:
+   - Gere sua chave privada no Console do Firebase (Configuracoes do Projeto
+     -> Contas de Servico -> Gerar nova chave privada).
+   - Renomeie o arquivo para 'firebase-chave.json' e coloque na raiz do
+     projeto (ao lado do pom.xml). Veja o modelo 'firebase-chave.exemplo.json'.
+
+2. ESTRUTURA DO BANCO NOSQL (CLOUD FIRESTORE):
+   - Colecao 'partidos'   -> documentos: 11, 26, 29, 35
+   - Colecao 'candidatos' -> documentos: PREFEITO_11, VEREADOR_11001, ...
+   - Colecao 'apuracao'   -> documentos: VEREADOR, PREFEITO (votosBrancos, votosNulos)
+
+3. COMO COMPILAR E RODAR:
+   - Via IDE (IntelliJ): abra a pasta raiz (onde esta o pom.xml), aguarde
+     o Maven baixar o firebase-admin e execute AplicacaoUrnaEletronica.
+   - Via Script: execute 'criar-executavel-windows.bat' (Windows) ou
+     './criar-executavel-linux.sh' (Linux).
+
+4. SENHA DO MESARIO (Iniciar e Encerrar Votacao): 99999
+====================================================================

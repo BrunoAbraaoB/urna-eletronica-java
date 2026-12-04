@@ -1,0 +1,19 @@
+git init# Credencial secreta do Firebase (NUNCA enviar ao GitHub)
+firebase-chave.json
+
+# Pastas geradas pela compilacao Maven e empacotamento
+target/
+dist/
+build/
+
+# Arquivos de IDE
+.idea/
+*.iml
+.vscode/
+.settings/
+.classpath
+.project
+
+# Arquivos temporarios do sistema operacional
+.DS_Store
+Thumbs.db
